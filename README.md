@@ -1,4 +1,4 @@
-<img width="2172" height="724" alt="Agentic AI Architecture and Governance" src="https://github.com/user-attachments/assets/2dc3fb1f-8f53-4a47-bba7-fc4e05427038" />
+<img width="2172" height="724" alt="Ahmad Raza | AI Solution Architect & Full-Stack AI Engineer" src="https://github.com/user-attachments/assets/2dc3fb1f-8f53-4a47-bba7-fc4e05427038" />
 
 
 ---
