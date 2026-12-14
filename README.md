@@ -1,39 +1,86 @@
-<img src= "https://raw.githubusercontent.com/ahmadsamii/ahmadsamii/master/software.png"></img>
-
-[![Ahmad's github stats](https://github-readme-stats.vercel.app/api?username=ahmadaliraza&show_icons=true&count_private=true)](https://github.com/anuraghazra/github-readme-stats)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadaliraza&layout=compact&count_private=true)](https://github.com/anuraghazra/github-readme-stats)
-
-<br>
-
-Welcome to my GitHub! I'm Ahmad, a Electrical Engineering graduate who has transitioned into Full Stack Software Engineering with 7+ years experience developing robust web applications for high-volume businesses and enterprises. Also i have contributed in a product that won Barclay’s 2017 Innovation Challenge. Developed automation platform which has beta clients including Fortune 500 companies.
+<img width="2172" height="724" alt="Agentic AI Architecture and Governance" src="https://github.com/user-attachments/assets/2dc3fb1f-8f53-4a47-bba7-fc4e05427038" />
 
 
-### ✔️ My Tech Stack
-- NodeJS
-- Python
-- Angular
-- MongoDB
-- Ionic Framework
+---
 
-### ✔️ I'm currently learning
-- ReactJS
-- Flutter
+# Ahmad Raza | AI Solution Architect & Full-Stack AI Engineer
 
-### 🌴 Fun fact
-- I am a big food lover and own a restaurant. ping me for recipies ;) 
+**Agentic AI · Agentic Governance · Enterprise Architecture**
 
-<br>
+I am a software engineer and solution architect with over 14 years of experience in software engineering, enterprise systems and solution architecture.
 
-### ☕ Get in touch
+My work focuses on architecting and developing enterprise AI solutions, autonomous agent systems and governance frameworks. I combine full-stack engineering with applied AI, distributed systems and cloud-native architecture to build secure, scalable and production-grade applications.
 
-<a href="https://www.linkedin.com/in/ahmad-ali-raza/">
-  <img align="left" alt="Ahmad's Linkdein" width="22px" src="https://raw.githubusercontent.com/simple-icons/simple-icons/a90c0e79a3158f2990ee3c1856941a8ac0c94d15/icons/linkedin.svg" />
-</a>
+## Core Expertise
 
-<a href="https://github.com/ahmadaliraza">
-  <img align="left" alt="Ahmad's Github" width="22px" src="https://raw.githubusercontent.com/simple-icons/simple-icons/a90c0e79a3158f2990ee3c1856941a8ac0c94d15/icons/github.svg" />
-</a>
+### Agentic AI & Engineering
 
-<a href="https://facebook.com/bhaai.jan">
-  <img align="left" alt="Ahmad's Facebook" width="22px" src="https://raw.githubusercontent.com/simple-icons/simple-icons/a90c0e79a3158f2990ee3c1856941a8ac0c94d15/icons/facebook.svg" />
-</a>
+- Autonomous AI agents and multi-agent architectures
+- Agent orchestration, delegation and tool integration
+- Agent memory, context management and state management
+- Retrieval-augmented generation (RAG)
+- Human-in-the-loop workflows
+- Agent evaluation, observability and operational reliability
+
+### Agentic AI Governance & Security
+
+- Agent identity, authentication and authorization
+- Policy-driven agent execution and access controls
+- Runtime guardrails and execution boundaries
+- Human oversight and approval mechanisms
+- AI risk management, auditability and traceability
+- Model and agent lifecycle governance
+- Responsible AI adoption within enterprise environments
+
+### Enterprise & Solution Architecture
+
+- Distributed systems and microservices
+- Event-driven and serverless architectures
+- Enterprise system integration
+- API architecture and data engineering
+- Cloud-native infrastructure
+- Scalability, resilience and security by design
+
+### Full-Stack Engineering
+
+- Modern web applications and backend services
+- Database architecture and data modelling
+- Infrastructure as code and deployment automation
+- Performance optimization and system observability
+- Software engineering standards and design patterns
+
+## Technology Stack
+
+| Domain | Technologies |
+|---|---|
+| Languages | TypeScript, JavaScript, SQL |
+| Agentic AI | LangGraph, LangChain, Tool Calling |
+| AI & LLMs | AWS Bedrock, Ollama, RAG |
+| Frontend | React, Next.js, Tailwind CSS |
+| Backend | Node.js, REST APIs, Microservices |
+| Cloud | AWS, Lambda, API Gateway |
+| Databases | PostgreSQL, MongoDB, DynamoDB |
+| Infrastructure & DevOps | Docker, CloudFormation, GitHub Actions |
+| Architecture | Distributed, Serverless, Event-Driven |
+
+## Current Focus
+
+- Enterprise agentic AI infrastructure
+- Runtime identity and authorization for AI agents
+- Agent governance and policy enforcement
+- Agent interoperability and orchestration
+- AI evaluation, observability and reliability
+- Enterprise AI adoption and intelligent automation
+- Open-source engineering tools and AI infrastructure
+
+## Engineering Principles
+
+- Autonomy must operate within defined governance boundaries.
+- Security and governance belong in the architecture, not as afterthoughts.
+- AI systems must be observable, auditable and measurable.
+- Architectural decisions must serve business objectives.
+- Prefer simplicity, maintainability and predictable operational costs.
+
+---
+
+**Architecting intelligent systems with governed autonomy.**
