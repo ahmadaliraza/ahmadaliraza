@@ -3,84 +3,97 @@
 
 ---
 
-# Ahmad Raza | AI Solution Architect & Full-Stack AI Engineer
+# Hey, I'm Ahmad 👋
 
-**Agentic AI · Agentic Governance · Enterprise Architecture**
+### AI Solution Architect | Full-Stack AI Engineer | Agentic AI & Governance
 
-I am a software engineer and solution architect with over 14 years of experience in software engineering, enterprise systems and solution architecture.
+*Engineer by profession. Architect by mindset. Chef by passion.*
 
-My work focuses on architecting and developing enterprise AI solutions, autonomous agent systems and governance frameworks. I combine full-stack engineering with applied AI, distributed systems and cloud-native architecture to build secure, scalable and production-grade applications.
+I'm a software engineer and solution architect with over a decade of experience building software, designing enterprise systems and solving complex engineering problems.
 
-## Core Expertise
+These days, I spend most of my time building intelligent systems, architecting AI agents and figuring out how to give machines autonomy without giving them too much freedom.
 
-### Agentic AI & Engineering
+I enjoy working at the intersection of software engineering, artificial intelligence, enterprise architecture and governance.
 
-- Autonomous AI agents and multi-agent architectures
-- Agent orchestration, delegation and tool integration
-- Agent memory, context management and state management
-- Retrieval-augmented generation (RAG)
-- Human-in-the-loop workflows
-- Agent evaluation, observability and operational reliability
+> Making AI more autonomous, without making it less accountable.
 
-### Agentic AI Governance & Security
+## 🧠 What I Work On
 
-- Agent identity, authentication and authorization
-- Policy-driven agent execution and access controls
-- Runtime guardrails and execution boundaries
-- Human oversight and approval mechanisms
-- AI risk management, auditability and traceability
-- Model and agent lifecycle governance
-- Responsible AI adoption within enterprise environments
-
-### Enterprise & Solution Architecture
-
-- Distributed systems and microservices
-- Event-driven and serverless architectures
-- Enterprise system integration
-- API architecture and data engineering
-- Cloud-native infrastructure
-- Scalability, resilience and security by design
-
-### Full-Stack Engineering
-
-- Modern web applications and backend services
-- Database architecture and data modelling
-- Infrastructure as code and deployment automation
-- Performance optimization and system observability
-- Software engineering standards and design patterns
-
-## Technology Stack
-
-| Domain | Technologies |
+| Domain | Areas of Interest & Expertise |
 |---|---|
-| Languages | TypeScript, JavaScript, SQL |
-| Agentic AI | LangGraph, LangChain, Tool Calling |
-| AI & LLMs | AWS Bedrock, Ollama, RAG |
-| Frontend | React, Next.js, Tailwind CSS |
-| Backend | Node.js, REST APIs, Microservices |
-| Cloud | AWS, Lambda, API Gateway |
-| Databases | PostgreSQL, MongoDB, DynamoDB |
-| Infrastructure & DevOps | Docker, CloudFormation, GitHub Actions |
-| Architecture | Distributed, Serverless, Event-Driven |
+| 🤖 **Agentic AI** | Autonomous agents, multi-agent systems, orchestration, agent memory and tool integration |
+| 🛡️ **Agentic Governance** | Agent identity, authorization, runtime policies, guardrails, human oversight and auditability |
+| 🏗️ **Solution Architecture** | Enterprise systems, distributed architectures, microservices and system integration |
+| 💻 **Full-Stack Engineering** | Backend engineering, frontend applications, APIs and database architecture |
+| ☁️ **Cloud Engineering** | Serverless systems, cloud-native applications, infrastructure as code and DevOps |
+| 🔬 **Applied AI** | LLM integration, RAG, conversational AI, evaluation and intelligent automation |
 
-## Current Focus
+## ⚙️ My Engineering Toolbox
+
+**Languages & Runtime**
+
+TypeScript · JavaScript · SQL · Node.js
+
+**Artificial Intelligence**
+
+AWS Bedrock · LangGraph · LangChain · Ollama · RAG · LLMs
+
+**Frontend**
+
+React · Next.js · Tailwind CSS
+
+**Data & Storage**
+
+PostgreSQL · MongoDB · DynamoDB
+
+**Cloud & Infrastructure**
+
+AWS · Lambda · API Gateway · Docker · CloudFormation · GitHub Actions
+
+**Architecture**
+
+Microservices · Serverless · Event-Driven Systems · Distributed Systems
+
+*The toolbox keeps evolving. Good engineering principles don't.*
+
+## 🔭 Currently Exploring
 
 - Enterprise agentic AI infrastructure
 - Runtime identity and authorization for AI agents
 - Agent governance and policy enforcement
-- Agent interoperability and orchestration
-- AI evaluation, observability and reliability
-- Enterprise AI adoption and intelligent automation
-- Open-source engineering tools and AI infrastructure
+- Agent interoperability, memory and orchestration
+- AI evaluation, observability and operational reliability
+- Open-source developer tools and AI infrastructure
 
-## Engineering Principles
+## 📐 Things I Believe In
 
-- Autonomy must operate within defined governance boundaries.
-- Security and governance belong in the architecture, not as afterthoughts.
-- AI systems must be observable, auditable and measurable.
-- Architectural decisions must serve business objectives.
-- Prefer simplicity, maintainability and predictable operational costs.
+- Good architecture solves problems. Great architecture avoids creating new ones.
+- Autonomy without governance is a production incident waiting to happen.
+- Not every problem needs an LLM.
+- Security and observability are requirements, not backlog items.
+- Simplicity is an architectural achievement.
+- The best technology is the one that gets the job done reliably.
+
+## 🍳 Life Beyond the Keyboard
+
+There is more to life than architecture diagrams, pull requests and production logs.
+
+- 🍔 **Food lover:** Good food is always worth a detour.
+- 👨‍🍳 **Professional chef:** I've also owned a restaurant. Apparently, managing a kitchen and managing distributed systems have more in common than you'd think.
+- 🦸 **Marvel enthusiast:** Iron Man is my favourite. Building intelligent systems and having a J.A.R.V.I.S. of my own sounds like a reasonable career objective.
+- 🎧 **Music lover:** A good playlist makes everything better, including debugging.
+- 🚗 **Long drives:** An open road, good music and no scheduled meetings.
+
+*Sometimes I architect systems. Sometimes I architect dinner.*
+
+## 💭 My Personal Philosophy
+
+Stay curious. Keep building. Question assumptions. Learn something new every day.
+
+Technology changes, frameworks come and go, but curiosity and the ability to solve problems never go out of fashion.
 
 ---
 
-**Architecting intelligent systems with governed autonomy.**
+**Build intelligently. Architect responsibly. Stay human.**
+
+`Powered by curiosity, good food, great music and a little inspiration from Tony Stark.`
